@@ -11,3 +11,5 @@
 - `%maxram%`: Shows the maximum RAM that the JavaVM can utilize.
 - `%serverip%`: Sets the server IP displayed in activity and embed. If specified in server.properties, it uses the bound IP; otherwise, it shows "not set."
 - `%uptime%`: Displays the server's uptime.
+
+There are more placeholders avaible, if you use PlaceholderAPI (only placeholders that don't require a player)
